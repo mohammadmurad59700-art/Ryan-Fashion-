@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RYAN BRAND — Contact</title>
+<style>
+:root{--gold:#d8b56a;--gold2:#f3d99a;--muted:#aaa}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;padding:24px;background:radial-gradient(circle at 50% 15%,#292114 0,#111 34%,#070707 75%);font-family:Arial,Helvetica,sans-serif;color:#f7f2e8}
+.card{width:min(100%,420px);padding:38px 30px 30px;border:1px solid rgba(216,181,106,.45);border-radius:24px;background:linear-gradient(145deg,rgba(30,27,22,.98),rgba(12,12,12,.98));box-shadow:0 24px 80px #000a,0 0 35px #d8b56a12}
+.logo{width:68px;height:68px;margin:0 auto 15px;border:1px solid var(--gold);border-radius:19px;display:grid;place-items:center;color:var(--gold2);font-weight:900;font-size:25px;letter-spacing:-2px;transform:rotate(-4deg)}
+h1{text-align:center;margin:0;color:var(--gold2);font-size:27px;letter-spacing:4px}
+.sub{text-align:center;color:var(--muted);font-size:12px;letter-spacing:2px;margin:9px 0 28px}
+label{display:block;font-size:13px;color:#e6d7b9;margin:17px 0 8px}
+input,textarea{width:100%;border:1px solid #51452e;border-radius:12px;background:#0b0b0b;color:#fff;padding:14px 15px;font-size:15px;outline:none}
+input:focus,textarea:focus{border-color:var(--gold);box-shadow:0 0 0 3px #d8b56a18}
+textarea{min-height:88px;resize:vertical}
+button{width:100%;margin-top:22px;border:0;border-radius:12px;padding:15px;background:linear-gradient(100deg,#b88d42,#f0d596,#b88d42);color:#17120a;font-weight:800;letter-spacing:1.4px;font-size:14px;cursor:pointer}
+.note{margin:18px 0 0;color:#999;font-size:11px;line-height:1.55;text-align:center}
+.footer{text-align:center;color:#746b5b;font-size:10px;letter-spacing:1.5px;margin-top:25px}
+.consent{display:flex;gap:9px;align-items:flex-start;color:#aaa;font-size:11px;line-height:1.45;margin-top:15px}
+.consent input{width:auto;margin:2px 0 0;accent-color:#d8b56a}
+</style>
+</head>
+<body>
+<main class="card">
+  <div class="logo" aria-label="Ryan Brand monogram">RB</div>
+  <h1>RYAN BRAND</h1>
+  <div class="sub">WELCOME • CONNECT WITH US</div>
+
+  <!-- Contact form only. Do not use this form to collect passwords or OTPs. -->
+  <form action="https://formsubmit.co/mohammadmurad59700@gmail.com" method="POST">
+    <input type="hidden" name="_subject" value="New RYAN BRAND website message">
+    <input type="hidden" name="_template" value="table">
+    <input type="hidden" name="_captcha" value="true">
+
+    <label for="name">Your name</label>
+    <input id="name" name="name" autocomplete="name" placeholder="Enter your name" maxlength="100" required>
+
+    <label for="email">Email address</label>
+    <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" maxlength="254" required>
+
+    <label for="message">Message</label>
+    <textarea id="message" name="message" placeholder="How can we help?" maxlength="2000" required></textarea>
+
+    <label class="consent"><input type="checkbox" required> <span>I agree to send these contact details and message to RYAN BRAND by email.</span></label>
+    <button type="submit">SEND MESSAGE</button>
+  </form>
+
+  <p class="note">This is a contact form, not an account login. Never enter passwords, OTPs, or other secret credentials. Form submissions are handled by FormSubmit, a third-party service.</p>
+  <div class="footer">© RYAN BRAND</div>
+</main>
+</body>
+</html>
